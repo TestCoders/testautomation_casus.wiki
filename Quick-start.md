@@ -20,7 +20,9 @@ NOTE: for windows this path would be different! For example: C:\Users\TestCoder\
 
 5. run the docker-compose command:
 `docker compose up -d`
-or `docker compose -f docker-compose.arm64.yml up`: in case you're host machine is running on arm (like apple silicon chips) instead of intel or amd.
+
+(or `docker compose -f docker-compose.arm64.yml up`: in case you're host machine is running on arm (like apple silicon chips) instead of intel or amd.)
+
 The -d flag is optional for daemon mode so you don't get the output, omit if you want to see what is happening.
 NOTE: in windows these commands can not be chained so you have to run docker-compose build and after docker-compose up -d
 
