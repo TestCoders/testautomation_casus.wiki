@@ -6,12 +6,12 @@
 2. Check you have docker running
 `docker --version`
 example output:
-Docker version 18.09.0, build 4d60db4
+Docker version 24.0.2, build cb74dfcd85
 
-3. Check you have docker-compose
-`docker-compose --version`
-example output:
-docker-compose version 1.23.2, build 1110ad0
+3. Check you have docker compose
+`docker compose version`
+example output: 
+Docker Compose version v2.18.1
 
 4. cd to the root of the workshop folder
 example:
